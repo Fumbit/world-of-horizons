@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>One Piece: World of Horizons — Story Chronicle, Character Compendium &amp; Relationship Atlas</title>
+  <meta name="description" content="Complete interactive chronicle, detailed character dossiers, faction rosters, relationship web, and Devil Fruit encyclopedia for the One Piece: World of Horizons roleplay." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23142233'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%23d6a755' stroke-width='2.5'/%3E%3Cpath d='M32 10L37 27L54 32L37 37L32 54L27 37L10 32L27 27Z' fill='%23d6a755'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#story" class="brand" id="brand-home">
+        <svg class="brand-compass" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <circle cx="32" cy="32" r="28" stroke="currentColor" stroke-width="2.2" />
+          <circle cx="32" cy="32" r="21" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3" />
+          <path d="M32 6L37 27L58 32L37 37L32 58L27 37L6 32L27 27L32 6Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1.6" />
+          <circle cx="32" cy="32" r="3.5" fill="currentColor" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-kicker">The Second Age of Pirates</span>
+          <span class="brand-title">World of Horizons</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary sections">
+        <button class="nav-tab active" data-view="story" id="nav-story">Story Chronicle</button>
+        <button class="nav-tab" data-view="characters" id="nav-characters">Characters (76)</button>
+        <button class="nav-tab" data-view="relationships" id="nav-relationships">Relationships</button>
+        <button class="nav-tab" data-view="factions" id="nav-factions">Crews &amp; Marines</button>
+        <button class="nav-tab" data-view="devil-fruits" id="nav-devil-fruits">Devil Fruits</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero" aria-label="World of Horizons introduction">
+    <img src="assets/hero_horizons.jpg" alt="Pirate galleon and Marine warship sailing toward Grand Line islands" class="hero-bg" />
+    <div class="hero-scrim"></div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">Gaia Online Roleplay Compendium &middot; Living Archive</div>
+      <h1>One Piece: World of Horizons</h1>
+      <p class="hero-lead">
+        Monkey D. Luffy died smiling on the scaffold at Foosha Village—igniting the Second Age of Pirates.
+        Explore every character dossier, crew roster, Marine task force, Devil Fruit, hidden bloodline, and story shift across the Four Blues and the Grand Line.
+      </p>
+      <div class="hero-actions">
+        <button class="btn btn-brass" id="cta-browse-characters">Browse All 76 Characters</button>
+        <button class="btn btn-outline-light" id="cta-view-relationships">Explore Relationship Web</button>
+        <button class="btn btn-outline-light" id="cta-read-story">Read Story So Far</button>
+      </div>
+      <div class="hero-stats" id="hero-stats"></div>
+    </div>
+  </section>
+
+  <!-- Main Views -->
+  <main class="main-wrap">
+    <!-- 1. STORY CHRONICLE -->
+    <section class="view-panel active" id="view-story" aria-labelledby="heading-story">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Chronicle &amp; Status Progression</div>
+          <h2 id="heading-story">The Story So Far</h2>
+          <p class="section-desc">
+            From Luffy's final words at Dawn Island to the flames over Rush Town and the major character transformations recorded across the Profiles thread—built modularly so Pages 2–223 drop right in after Desktop sync.
+          </p>
+        </div>
+        <div class="chip-row">
+          <a href="https://www.gaiaonline.com/forum/series-related-miscellaneous-role-play/one-piece-world-of-horizons-o-a/t.110383242/" target="_blank" rel="noopener" class="btn btn-subtle">Main RP Thread &nearr;</a>
+          <a href="https://www.gaiaonline.com/forum/barton-ooc/one-piece-world-of-horizons-profiles/t.110382867/" target="_blank" rel="noopener" class="btn btn-subtle">Profiles Thread &nearr;</a>
+        </div>
+      </div>
+
+      <div id="story-prologue-slot"></div>
+      <div id="story-arcs-slot"></div>
+
+      <h3 class="sub-heading">Confirmed Character Changes &amp; Status Shifts</h3>
+      <p class="sub-lead">
+        Even before importing Story Pages 2–223, updated dossiers across the Profiles thread reveal critical turning points—captures, shattered minds, Devil Fruit awakenings, and fractured families.
+      </p>
+      <div class="shifts-grid" id="story-shifts-slot"></div>
+
+      <div class="roadmap-panel" id="story-roadmap-slot"></div>
+    </section>
+
+    <!-- 2. CHARACTER COMPENDIUM -->
+    <section class="view-panel" id="view-characters" aria-labelledby="heading-characters">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Wanted Posters &amp; Marine Dossiers</div>
+          <h2 id="heading-characters">Character Compendium</h2>
+          <p class="section-desc">
+            64 complete, untruncated character dossiers extracted from Pages 1–6 (plus 12 official roster entries pre-indexed for Page 7 sync). Click any character to inspect their full biography, combat abilities, current story status, and connected characters.
+          </p>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-controls-row">
+          <input type="search" id="char-search" class="field-input" placeholder="Search name, fruit, crew, ability, player..." aria-label="Search characters" />
+          <select id="char-faction-filter" class="field-select" aria-label="Filter by faction">
+            <option value="all">All Crews &amp; Units</option>
+          </select>
+          <select id="char-player-filter" class="field-select" aria-label="Filter by player">
+            <option value="all">All Players</option>
+          </select>
+          <select id="char-sort" class="field-select" aria-label="Sort characters">
+            <option value="story-first">Sort: Story Shifts First</option>
+            <option value="bounty-desc">Sort: Highest Bounty</option>
+            <option value="name-asc">Sort: Name (A–Z)</option>
+            <option value="post-asc">Sort: Profile Post Order</option>
+          </select>
+        </div>
+        <div class="side-pills" id="side-pills" role="group" aria-label="Filter by allegiance"></div>
+      </div>
+
+      <div class="results-bar">
+        <span id="char-count-label">Showing 76 characters</span>
+        <button class="btn btn-subtle" id="reset-filters-btn" style="padding: 0.35rem 0.75rem; font-size: 0.78rem;">Reset Filters</button>
+      </div>
+
+      <div class="char-grid" id="char-grid"></div>
+    </section>
+
+    <!-- 3. RELATIONSHIPS & INTERACTION ATLAS -->
+    <section class="view-panel" id="view-relationships" aria-labelledby="heading-relationships">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Bloodlines, Rivalries &amp; Crew Bonds</div>
+          <h2 id="heading-relationships">Character Interaction &amp; Relationship Atlas</h2>
+          <p class="section-desc">
+            Explore how characters collide across factions—from the Nuri sisters' bio-armor tragedy and the Shepard family's Marine schism to the 801st Rat-Catchers brotherhood and the Rush Town opening. Click any node in the web to inspect every tie.
+          </p>
+        </div>
+      </div>
+
+      <div class="graph-shell">
+        <div class="graph-toolbar">
+          <div class="side-pills" id="graph-cluster-pills"></div>
+          <span style="font-size:0.78rem; color: var(--ink-muted);">Click any character node to inspect connections</span>
+        </div>
+        <div class="graph-layout">
+          <div class="graph-canvas-wrap">
+            <svg id="rel-svg" viewBox="0 0 760 500" role="img" aria-label="Interactive character relationship network"></svg>
+          </div>
+          <aside class="graph-inspector" id="graph-inspector">
+            <div class="section-kicker">Connection Inspector</div>
+            <h3 style="font-family: var(--font-display); margin: 0;">Select a Character</h3>
+            <p style="font-family: var(--font-serif); color: var(--ink-secondary); margin: 0;">
+              Click any node on the relationship chart to highlight all linked characters, read their exact canonical interactions, and jump straight into their full dossier.
+            </p>
+          </aside>
+        </div>
+        <div class="graph-legend">
+          <span class="legend-item"><span class="legend-swatch" style="background:#9a2828"></span> Rivalry / Conflict</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:#b07c27"></span> Family / Bloodline</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:#1b4973"></span> Marine Unit / Command</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:#1d5b5b"></span> Pirate Crewmates</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:#6f3c80"></span> Mentor / Idol</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:#c4511c"></span> Trauma / Secret / Alliance</span>
+        </div>
+      </div>
+
+      <h3 class="sub-heading">Detailed Interaction Breakdowns</h3>
+      <p class="sub-lead">Deep-dive narratives into every confirmed family conflict, secret identity, crew bond, and opening encounter.</p>
+      <div class="threads-stack" id="rel-threads-slot"></div>
+    </section>
+
+    <!-- 4. FACTIONS, CREWS & MARINE COMMAND -->
+    <section class="view-panel" id="view-factions" aria-labelledby="heading-factions">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Rosters, Flagships &amp; Command Structure</div>
+          <h2 id="heading-factions">Pirate Crews, Warlords &amp; Marine Divisions</h2>
+          <p class="section-desc">
+            Every rookie pirate crew (with ship names and open crew positions), the restored Seven Warlords, Wanted Dead captains, elite Marine task forces, and World Government divisions. Click any member to open their full dossier.
+          </p>
+        </div>
+      </div>
+
+      <div class="factions-grid" id="factions-grid"></div>
+    </section>
+
+    <!-- 5. DEVIL FRUIT ATLAS -->
+    <section class="view-panel" id="view-devil-fruits" aria-labelledby="heading-devil-fruits">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Official Registry &middot; Paramecia, Zoan &amp; Logia</div>
+          <h2 id="heading-devil-fruits">Devil Fruit Encyclopedia</h2>
+          <p class="section-desc">
+            Canonical and custom fanon Devil Fruits registered in World of Horizons, linked directly to their current wielders.
+          </p>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-controls-row" style="grid-template-columns: 1.8fr 1fr 1fr;">
+          <input type="search" id="df-search" class="field-input" placeholder="Search Devil Fruit name, power, or wielder..." aria-label="Search Devil Fruits" />
+          <select id="df-type-filter" class="field-select" aria-label="Filter by fruit type">
+            <option value="all">All Types (Paramecia, Zoan, Logia)</option>
+            <option value="Paramecia">Paramecia</option>
+            <option value="Zoan">Zoan</option>
+            <option value="Logia">Logia</option>
+          </select>
+          <select id="df-status-filter" class="field-select" aria-label="Filter by availability">
+            <option value="all">All Statuses</option>
+            <option value="Eaten">Eaten (Active in Story)</option>
+            <option value="Reserved">Reserved</option>
+            <option value="Available">Available</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="results-bar">
+        <span id="df-count-label"></span>
+      </div>
+      <div class="df-grid" id="df-grid"></div>
+    </section>
+  </main>
+
+  <!-- Character Dossier Modal -->
+  <div class="modal-backdrop" id="dossier-backdrop" role="dialog" aria-modal="true" aria-labelledby="dossier-title">
+    <div class="dossier-modal">
+      <div class="dossier-topbar">
+        <span class="dossier-stamp" id="dossier-stamp">WANTED &middot; WORLD OF HORIZONS</span>
+        <button class="modal-close" id="dossier-close" aria-label="Close character dossier">&times;</button>
+      </div>
+      <div class="dossier-scroll" id="dossier-body"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>One Piece: World of Horizons</strong> &middot; Created on Gaia Online by Liiroy_Jenkins, littleanimefreak6 &amp; The_Prince1990 (Mod: Shadow_DarkPhoenix).
+      </div>
+      <div>
+        Published on GitHub Pages &middot; Modular data ready for Desktop Pages 2–223 &amp; Page 7 sync.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modular Data Layers -->
+  <script src="data/characters.js"></script>
+  <script src="data/factions.js"></script>
+  <script src="data/relationships.js"></script>
+  <script src="data/story.js"></script>
+  <script src="data/devilFruits.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
