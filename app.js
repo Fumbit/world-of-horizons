@@ -94,6 +94,14 @@
         "charlotte-mousse", "maddie-mednis", "basil-mednis", "isabelle-shepard",
         "rivi-sniper", "rodrigo-stahl", "parsnip"
       ]
+    },
+    {
+      id: "wg-gravewalkers",
+      label: "CP8, Polar Stars & Gravewalkers",
+      nodes: [
+        "helmen-darrow", "musha", "marcus-kosminski", "alioth", "alkaid",
+        "anton-volk", "zarya-pleradine", "enki-ironsong", "alejandro-guadalope"
+      ]
     }
   ];
 
@@ -186,11 +194,11 @@
     const pendingCount = CHARACTERS.length - completeCount;
     const eatenDf = DEVIL_FRUITS.filter((d) => d.status === "Eaten").length;
     const stats = [
-      { num: `${completeCount} / ${CHARACTERS.length}`, label: `Full Character Dossiers (+${pendingCount} Page 7 queued)` },
+      { num: `${completeCount} / ${CHARACTERS.length}`, label: `Complete Dossiers (All 7 Profile Pages Synced!)` },
       { num: `${FACTIONS.length}`, label: "Pirate Crews, Warlords & Marine Units" },
       { num: `${RELATIONSHIPS.edges.length}+`, label: "Mapped Character Interactions & Ties" },
       { num: `${eatenDf} / ${DEVIL_FRUITS.length}`, label: "Active & Indexed Devil Fruits" },
-      { num: `Pg 1 / ${STORY.meta.totalStoryPages}`, label: "Story Synced (2–223 Ready for Desktop)" }
+      { num: `Pg 1 / ${STORY.meta.totalStoryPages}`, label: "Story Synced (Pages 2–223 Ready)" }
     ];
     const el = document.getElementById("hero-stats");
     el.innerHTML = stats
@@ -762,16 +770,16 @@
       ? `
         <div class="evolution-box">
           <div class="evolution-head">
-            <strong>Confirmed Story Progression — Compare Original vs. Updated Profile</strong>
+            <strong>Confirmed Profile Evolution — Compare Original vs. Updated Dossier</strong>
             <div class="evo-toggle-group" role="group" aria-label="Compare character progression">
-              <button class="evo-btn ${showingBefore ? "active" : ""}" data-evo="before">Before (Post #33 — Padlock Sniper)</button>
-              <button class="evo-btn ${!showingBefore ? "active" : ""}" data-evo="after">After (Post #81 — Marine Weapon)</button>
+              <button class="evo-btn ${showingBefore ? "active" : ""}" data-evo="before">${esc(c.evolution.beforeTitle || "Before")}</button>
+              <button class="evo-btn ${!showingBefore ? "active" : ""}" data-evo="after">${esc(c.evolution.afterTitle || "After")}</button>
             </div>
           </div>
           <p style="font-family:var(--font-serif); font-size:0.9rem; color:var(--ink-secondary); margin:0;">
             ${showingBefore
-              ? "Viewing Briska Nuri's original dossier as a prosthetics scientist and Padlock Pirates sniper before her capture by Mireille."
-              : "Viewing Briska Nuri's current conditioned dossier after Mireille wiped her conscious memories and integrated Sea Salt Bio-Armor."}
+              ? `Viewing ${esc(c.name)}'s earlier profile (${esc(c.evolution.beforePostId)}) before their story/profile evolution.`
+              : `Viewing ${esc(c.name)}'s current updated profile (${esc(c.evolution.afterPostId)}).`}
           </p>
         </div>
       `

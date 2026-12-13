@@ -165,13 +165,14 @@ window.WOH_FACTIONS = [
     side: "Marines",
     shipName: "801st Interceptor Vessel",
     captainId: "tatsubo-tomoyuki",
-    summary: "Founded by Admiral Ashura 'Shiro-Raion' Tatsuya to hunt pirates too dangerous or slippery for conventional Marines. A tight-knit, wildly eccentric brotherhood uniting Tyrannosaurus Zoan Captain Tatsubō, his Spider Miles childhood friend Dr. Sakuya Kimawashi, Ashura's 51-year protégé Sione Fatu, and pro-wrestling fanatic 'Blitz Liger' Reginald Paul Jones.",
+    summary: "Founded by Admiral Ashura 'Shiro-Raion' Tatsuya to hunt pirates too dangerous or slippery for conventional Marines. A tight-knit brotherhood uniting Tyrannosaurus Zoan Captain Tatsubō, his Spider Miles childhood friend Dr. Sakuya Kimawashi, Ashura's 51-year protégé Sione Fatu, pro-wrestling fanatic 'Blitz Liger' Reginald Paul Jones, and half-Mink Ensign Jade 'Spots' Ripley.",
     seats: [
       { role: "Patron / Admiral", characterId: "ashura-tatsuya" },
       { role: "Captain", characterId: "tatsubo-tomoyuki" },
       { role: "Warrant Officer", characterId: "sione-fatu" },
       { role: "Lieutenant (Blitz Liger)", characterId: "reginald-jones" },
-      { role: "Lieutenant & Unit Medic", characterId: "sakuya-kimawashi" }
+      { role: "Lieutenant & Unit Medic", characterId: "sakuya-kimawashi" },
+      { role: "Ensign (Half-Mink)", characterId: "jade-ripley" }
     ]
   },
   {
@@ -181,7 +182,7 @@ window.WOH_FACTIONS = [
     side: "Marines",
     shipName: "Maelstrom Flagship",
     captainId: "prince-timaeus",
-    summary: "Commanded by Rear Admiral Prince Timaeus and Vice-Captain Freya Wright ('Baransu', gifted her halberd Shadow's Embrace by Admiral V Shepard). Includes healer Lunaria Langston, swift officer Tite, theatrical Horu Horu no Mi recruit Aoiaka Hanamaru, and Petty Officer Selina.",
+    summary: "Commanded by Rear Admiral Prince Timaeus and Vice-Captain Freya Wright ('Baransu', gifted her halberd Shadow's Embrace by Admiral V Shepard). Includes healer Lunaria Langston, swift officer Tite, theatrical Horu Horu no Mi recruit Aoiaka Hanamaru, and Loguetown survivor Petty Officer Selina.",
     seats: [
       { role: "Captain (Rear Admiral)", characterId: "prince-timaeus" },
       { role: "Vice-Captain (Lt. Commander)", characterId: "freya-wright" },
@@ -220,24 +221,23 @@ window.WOH_FACTIONS = [
       { role: "G-5 Marine Captain", characterId: "ryusei-takahashi" },
       { role: "Lieutenant ('Grim Pirate Hunter')", characterId: "jack-punkin" },
       { role: "Lieutenant ('Poison Hand')", characterId: "tarte-charlotte" },
-      { role: "Lieutenant (Marine Chef)", characterId: "basil-mednis" },
-      { role: "Ensign", characterId: "jade-ripley" }
+      { role: "Lieutenant (Marine Chef)", characterId: "basil-mednis" }
     ]
   },
   {
     id: "world-government",
-    name: "World Government, CP8 & Polar Stars",
+    name: "World Government, CP8 (S.A.D.) & Polar Stars",
     category: "Cipher Pol & Celestial Dragons",
     side: "World Government",
     shipName: "Mary Geoise Authority",
     captainId: "helmen-darrow",
-    summary: "The shadowy intelligence arm of the World Government (CP8 Commander Helmen Darrow 'The Solution', Musha, and Marcus Kosminski 'The Gravedigger') and the Logia-wielding Celestial Dragons known as the Polar Stars (Alioth and Alkaid).",
+    summary: "The shadowy Special Activities Division of CP8—led by Helmen Darrow ('The Solution'), who personally recruited Wano prodigy Musha and Impel Down-born Marcus Kosminski ('The Gravedigger')—alongside the Logia-wielding Seven Polar Stars Alioth (Master of Justice) and Alkaid (Master of Administration).",
     seats: [
       { role: "CP8 Commander ('The Solution')", characterId: "helmen-darrow" },
-      { role: "WG Operative 02", characterId: "musha" },
-      { role: "WG Operative 03 ('The Gravedigger')", characterId: "marcus-kosminski" },
-      { role: "Polar Star 01 (Wind Logia)", characterId: "alioth" },
-      { role: "Polar Star 02 (Paper Logia)", characterId: "alkaid" }
+      { role: "CP8 Commander (S.A.D.)", characterId: "musha" },
+      { role: "CP8 Commander ('The Gravedigger')", characterId: "marcus-kosminski" },
+      { role: "Polar Star — Master of Justice", characterId: "alioth" },
+      { role: "Polar Star — Master of Administration", characterId: "alkaid" }
     ]
   }
 ];

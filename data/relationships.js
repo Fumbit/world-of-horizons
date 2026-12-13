@@ -142,12 +142,37 @@ window.WOH_RELATIONSHIPS = {
       ]
     },
     {
+      id: "cp8-polar-gravewalkers",
+      title: "CP8 Special Activities Division, Polar Stars & Gravewalker Obsession",
+      tag: "Page 7 Dossiers",
+      accent: "crimson",
+      summary: "Profiles from Page 7 reveal tight, unsettling bonds at both ends of the world's power spectrum: Helmen Darrow's hand-picked CP8 killing squad, the insulated Seven Polar Stars of Mary Geoise, and the Black Blood Doctor's possessive fixation on Gravewalker Captain Anton Volk.",
+      participants: ["helmen-darrow", "musha", "marcus-kosminski", "alioth", "alkaid", "anton-volk", "zarya-pleradine", "enki-ironsong"],
+      breakdown: [
+        {
+          pair: "Helmen Darrow ↔ Musha & Marcus Kosminski ('The Gravedigger')",
+          dynamic: "CP8 Handler & Hand-Picked Weapons",
+          detail: "Helmen Darrow ('The Solution') personally recruited Wano prodigy Musha after his parents (Rear Admiral Sōki and kunoichi Yagyū) died opposing the leader of the Revolutionaries—offering Musha a path to vengeance. Darrow likewise hand-selected 14-year-old Impel Down-born sociopath Marcus Kosminski into S.A.D., forging him through brutal conditioning and nicknaming him 'Kid.'"
+        },
+        {
+          pair: "Zarya Pleradine ↔ Anton 'Hellwalker' Volk",
+          dynamic: "Black Blood Doctor's Possessive Obsession",
+          detail: "45M Beli North Blue prodigy Zarya Pleradine views almost every human being as mere surgical 'materials'—except Gravewalker Captain Anton Volk, toward whom she develops a suffocating, possessive love, wanting to own every part of him figuratively and literally."
+        },
+        {
+          pair: "Alioth ↔ Alkaid ('Paper Master')",
+          dynamic: "Seven Polar Stars Inner Circle",
+          detail: "Both Logia-wielding Celestial Dragons keep the 'lower world' at arm's length and rely almost exclusively on their fellow Polar Stars: Alioth (Master of Justice, who even toppled her own corrupt mother) only relaxes around fellow Polar Stars, while Alkaid (Master of Administration) hates being alone and spends nearly all her time with them."
+        }
+      ]
+    },
+    {
       id: "golden-apple-and-units",
       title: "Crews, Marine Divisions & Cross-Faction Echoes",
       tag: "World Web",
       accent: "gold",
       summary: "Additional confirmed pairings binding the world's crews and Marine commands together as the story unfolds across the Four Blues and Grand Line.",
-      participants: ["hakari-shepard", "elizabeth-cromwell", "alexandra-ladair", "kurai-yoake", "terry-brine", "prince-timaeus", "freya-wright", "aoiaka-hanamaru", "rixx-caahd", "chunk-roccolli"],
+      participants: ["hakari-shepard", "elizabeth-cromwell", "alexandra-ladair", "kurai-yoake", "terry-brine", "prince-timaeus", "freya-wright", "aoiaka-hanamaru", "selina-kiki", "rixx-caahd", "chunk-roccolli"],
       breakdown: [
         {
           pair: "Hakari Shepard ↔ Elizabeth 'Snake-eyes' Cromwell",
@@ -205,6 +230,7 @@ window.WOH_RELATIONSHIPS = {
     { from: "lilith-salisbury", to: "mana-wang", type: "crew", label: "Padlock Doctor", note: "Chiyu Chiyu no Mi healer serving under Lilith." },
     { from: "lilith-salisbury", to: "iron-fang-requin", type: "crew", label: "Padlock Swordsman", note: "Iron Fang Requin serves as swordsman of the Padlock Pirates." },
     { from: "lilith-salisbury", to: "chef-lamb-biscuit", type: "crew", label: "Padlock Chef", note: "Lucius D. Barbarois sails incognito as Chef Lamb Biscuit." },
+    { from: "lilith-salisbury", to: "sei-tori", type: "crew", label: "Padlock Helmsman", note: "Gentle Fishman Island shark fishwoman steering The Drunken Siren." },
 
     // CherryBite Pirates & Mednis Secret
     { from: "basil-mednis", to: "maddie-mednis", type: "secret", label: "Unaware Marine Brother", note: "Marine Lt. Basil sends letters and money to his little sister Maddie, unaware she is a Supa Supa no Mi pirate chef." },
@@ -220,16 +246,29 @@ window.WOH_RELATIONSHIPS = {
     { from: "takeshi", to: "rosie-shepard", type: "crew", label: "Blue Flame Sniper", note: "Rosie 'Explosion' Shepard sails as sniper under Takeshi." },
     { from: "takeshi", to: "pyraxia-sinus", type: "crew", label: "Blue Flame Doctor", note: "Pyraxia serves as doctor aboard Oceanus Drake." },
 
+    // Gravewalker Pirates
+    { from: "zarya-pleradine", to: "anton-volk", type: "trauma", label: "Obsessive, Possessive Love", note: "The Black Blood Doctor views others as surgical materials, but develops a suffocating obsession with owning Gravewalker Captain Anton Volk." },
+    { from: "anton-volk", to: "enki-ironsong", type: "crew", label: "Gravewalker Musician", note: "Skypiea-born Will of D. musician sailing aboard Carcosa." },
+    { from: "anton-volk", to: "alejandro-guadalope", type: "crew", label: "Gravewalker Navigator", note: "Hito Hito no Mi navigator charting Carcosa's course." },
+
+    // CP8 S.A.D. & Polar Stars
+    { from: "helmen-darrow", to: "musha", type: "mentor", label: "CP8 Recruiter & Avenger", note: "Helmen Darrow approached Musha after his parents died stopping the Revolutionary leader, recruiting him into S.A.D. for vengeance." },
+    { from: "helmen-darrow", to: "marcus-kosminski", type: "mentor", label: "Handler & 'Kid' (Gravedigger)", note: "Helmen recruited 14-year-old Impel Down-born Marcus into CP8 S.A.D., putting him through brutal conditioning and calling him 'Kid.'" },
+    { from: "musha", to: "marcus-kosminski", type: "marine_unit", label: "CP8 S.A.D. Squadmates", note: "Fellow Special Activities Division commanders operating under Helmen Darrow." },
+    { from: "alioth", to: "alkaid", type: "family", label: "Seven Polar Stars Circle", note: "Alioth only relaxes around her fellow Polar Stars, and Alkaid avoids being alone by staying close to them." },
+
     // 801st Rat-Catchers (Riptide Unit)
     { from: "ashura-tatsuya", to: "sione-fatu", type: "mentor", label: "51-Year Mentor & Protégé", note: "Ashura lifted a four-year-old Sione off his knees and personally trained him for over five decades." },
     { from: "ashura-tatsuya", to: "tatsubo-tomoyuki", type: "marine_unit", label: "801st Admiral & Field Captain", note: "Ashura scouted Tyrannosaurus Zoan Tatsubō to lead the Rat-Catchers in the field." },
     { from: "ashura-tatsuya", to: "reginald-jones", type: "marine_unit", label: "Admiral & 'Wrestling Manager'", note: "Blitz Liger genuinely believes Admiral Ashura is his pro-wrestling manager grooming him for a secret WG title belt." },
+    { from: "ashura-tatsuya", to: "jade-ripley", type: "marine_unit", label: "Riptide Unit Ensign", note: "Half-Mink Marine Ensign Jade 'Spots' Ripley serves in the 801st Riptide Unit." },
     { from: "tatsubo-tomoyuki", to: "sakuya-kimawashi", type: "family", label: "Spider Miles Childhood Friends", note: "Unit Captain Tatsubō and unit medic Dr. Sakuya grew up together in Spider Miles before reuniting in the 801st." },
 
     // Other Marine Units
     { from: "prince-timaeus", to: "freya-wright", type: "marine_unit", label: "Maelstrom Command", note: "Rear Admiral Timaeus and Vice-Captain Freya Wright command the Maelstrom Unit." },
     { from: "prince-timaeus", to: "aoiaka-hanamaru", type: "marine_unit", label: "Maelstrom Recruit", note: "Theatrical Horu Horu no Mi recruit serving under Timaeus." },
     { from: "prince-timaeus", to: "lunaria-langston", type: "marine_unit", label: "Maelstrom Healer", note: "Lunaria 'The Moonlight Healer' Langston serves in Maelstrom." },
+    { from: "prince-timaeus", to: "selina-kiki", type: "marine_unit", label: "Maelstrom Petty Officer", note: "Loguetown survivor Selina serves as Petty Officer in Maelstrom Unit." },
     { from: "alexandra-ladair", to: "kurai-yoake", type: "marine_unit", label: "Storm Unit Command", note: "Captain Alex Ladair and nightmare-wielder Kurai Yoake lead the Storm Unit." },
     { from: "alexandra-ladair", to: "terry-brine", type: "marine_unit", label: "Storm Unit Subordinate", note: "Hyena Zoan Marine Terry Brine serves under Captain Alex." },
     { from: "rixx-caahd", to: "chunk-roccolli", type: "marine_unit", label: "Peace Keepers Unit", note: "Captain Rixx and initiate Chunk serve together in the Peace Keepers Unit." }

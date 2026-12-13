@@ -9,9 +9,9 @@ window.WOH_STORY = {
     totalStoryPages: 223,
     syncedStoryPages: 1,
     totalProfilePages: 7,
-    syncedProfilePages: 6,
-    syncedProfilePosts: 69,
-    lastUpdated: "2026-12-13 (Initial Cloud Build — Ready for Desktop Full-Story Sync)"
+    syncedProfilePages: 7,
+    syncedProfilePosts: 80,
+    lastUpdated: "2026-12-13 (All 7 Profile Pages Synced — Ready for Story Pages 2–223)"
   },
   prologue: {
     title: "Prologue: The Execution at Foosha Village",
@@ -73,12 +73,12 @@ window.WOH_STORY = {
     },
     {
       id: "shift-lilith-split",
-      title: "Lilith Salisbury's Fractured Psyche",
-      source: "Profiles Thread — Post #34",
-      category: "Psychological Status Shift",
+      title: "Lilith Salisbury's Fractured Psyche & Electric Fist Evolution",
+      source: "Profiles Thread — Post #34 vs. Updated Post #98",
+      category: "Psychological & Power Shift",
       impact: "High",
       characters: ["lilith-salisbury", "briska-nuri"],
-      summary: "Following the trauma of losing Briska Nuri from the Padlock Pirates, Captain Lilith Salisbury's mind split into two separate personalities that are completely unaware of one another—locking away painful emotions behind alternating identities."
+      summary: "Following the trauma of losing Briska Nuri from the Padlock Pirates, Captain Lilith Salisbury's mind split into two separate personalities completely unaware of one another—while her updated Page 7 profile (Post #98) also marks her shift from 'The Rubber Fist' to 'The Electric Fist' (Sutatikku Sutatikku no Mi). Open her dossier to compare Before & After!"
     },
     {
       id: "shift-kaida-departure",
@@ -119,28 +119,22 @@ window.WOH_STORY = {
   ],
   syncRoadmap: [
     {
-      segment: "Profiles Thread — Pages 1 to 6 (Posts #1–#89)",
+      segment: "Profiles Thread — All 7 Pages (Posts #1–#100)",
       status: "Synced",
-      progress: 86,
-      notes: "64 full character dossiers extracted with portraits, complete biographies, combat skills, Devil Fruits, Haki, weaknesses, and trivia (including Briska Nuri's before/after transformation)."
-    },
-    {
-      segment: "Profiles Thread — Post #90 & Page 7",
-      status: "Queued for Desktop Sync",
-      progress: 0,
-      notes: "12 roster-listed characters (Fleet Admiral Haganken, Enki D. Ironsong, Zarya Pleradine, Joseph 'Calamity' Jones, Polar Stars Alioth & Alkaid, etc.) are pre-indexed and ready to be hydrated on Desktop."
+      progress: 100,
+      notes: "ALL 7 pages fully imported! 74 complete character dossiers with portraits, biographies, combat kits, Devil Fruits, Haki, weaknesses, and Before/After evolution toggles for both Briska Nuri and Lilith Salisbury."
     },
     {
       segment: "Story Thread — Page 1 (Premise, Rules, Rosters, DF Index & Rush Town Opening)",
       status: "Synced",
       progress: 100,
-      notes: "Full Second Age of Pirates prologue, 130+ Devil Fruit registry, and Rush Town opening convergence (Flek, Kaoru, Archive Shepard) captured."
+      notes: "Full Second Age of Pirates prologue, 73-entry Devil Fruit registry, and Rush Town opening convergence (Flek, Kaoru, Archive Shepard) captured."
     },
     {
       segment: "Story Thread — Pages 2 to 223 (~3,315 RP Posts)",
-      status: "Queued for Desktop Sync",
+      status: "Ready for Upload",
       progress: 0,
-      notes: "Awaiting signed-in Gaia Online Desktop session to extract every island arc, crew battle, bounty jump, and character status update across all 223 pages into data/story.js."
+      notes: "Upload the exported Story JSON batches (Pages 2–60, 61–120, 121–180, 181–223) to populate every island arc, major battle, bounty increase, and character progression across the full story."
     }
   ]
 };
